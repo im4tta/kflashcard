@@ -30,15 +30,16 @@ export const deckMeta = {
 // consonants). This grouping is standard and stable, unlike example-word
 // associations, which is why we include it here — but as with all Khmer
 // content in this app, a native-speaker pass before classroom use is
-// still recommended.
+// still recommended. ណ and ឡ look like exceptions among the voiced letters,
+// but both are Series 1.
 const letters = [
   { ch: "ក", series: 1 }, { ch: "ខ", series: 1 }, { ch: "គ", series: 2 }, { ch: "ឃ", series: 2 }, { ch: "ង", series: 2 },
   { ch: "ច", series: 1 }, { ch: "ឆ", series: 1 }, { ch: "ជ", series: 2 }, { ch: "ឈ", series: 2 }, { ch: "ញ", series: 2 },
-  { ch: "ដ", series: 1 }, { ch: "ឋ", series: 1 }, { ch: "ឌ", series: 2 }, { ch: "ឍ", series: 2 }, { ch: "ណ", series: 2 },
+  { ch: "ដ", series: 1 }, { ch: "ឋ", series: 1 }, { ch: "ឌ", series: 2 }, { ch: "ឍ", series: 2 }, { ch: "ណ", series: 1 },
   { ch: "ត", series: 1 }, { ch: "ថ", series: 1 }, { ch: "ទ", series: 2 }, { ch: "ធ", series: 2 }, { ch: "ន", series: 2 },
   { ch: "ប", series: 1 }, { ch: "ផ", series: 1 }, { ch: "ព", series: 2 }, { ch: "ភ", series: 2 }, { ch: "ម", series: 2 },
   { ch: "យ", series: 2 }, { ch: "រ", series: 2 }, { ch: "ល", series: 2 }, { ch: "វ", series: 2 },
-  { ch: "ស", series: 1 }, { ch: "ហ", series: 1 }, { ch: "ឡ", series: 2 }, { ch: "អ", series: 1 },
+  { ch: "ស", series: 1 }, { ch: "ហ", series: 1 }, { ch: "ឡ", series: 1 }, { ch: "អ", series: 1 },
 ];
 
 export const cards = letters.map(({ ch, series }, index) => ({
